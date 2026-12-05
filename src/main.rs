@@ -31,7 +31,7 @@ fn main() {
             if bytes_read == 0 {
                 return;
             }
-            stream.write_all(b"PONG\r\n").unwrap();
+            stream.write_all(b"+PONG\r\n").unwrap();
         }
     }
 }
